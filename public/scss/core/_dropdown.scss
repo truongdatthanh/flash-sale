@@ -1,0 +1,97 @@
+.dropdown-language {
+  --dd-menu-width: 165px;
+  @include dd-menu(right, 12px);
+  .flag {
+    width: 22px;
+    height: 22px;
+    flex: 0 0 auto;
+  }
+  .dd-item {
+    .flag {
+      margin-right: 10px;
+    }
+  }
+  .language-select {
+    display: block;
+    padding: 4px;
+    text-align: center;
+    color: $body-color;
+  }
+}
+.dropdown-user {
+  --dd-menu-width: 200px;
+  @include dd-menu(center, 0);
+}
+.dropdown-cart {
+  --dd-menu-width: 275px;
+  --tt: 15px;
+  @include dd-menu(right, 12px);
+  .icon {
+    overflow: visible;
+  }
+  .badge {
+    @include absolute(-2px, null, null, 20px);
+    background: $secondary;
+    color: #050507;
+    border-radius: 20px;
+    padding: 3px 5px;
+    font-size: 0.625rem;
+    color: #fff;
+  }
+  .text-note {
+    font-weight: 500;
+    text-align: center;
+  }
+  .text-note,
+  .drop-item {
+    padding: 10px 16px;
+  }
+  .thumb-res {
+    width: 60px;
+    flex: 0 0 auto;
+    margin: 0 10px 0 0;
+  }
+  img {
+    margin: 0;
+  }
+  .tt {
+    display: block;
+    font-weight: 500;
+    @include ellips(2);
+    margin-bottom: 5px;
+  }
+  .price {
+    &-sale {
+      font-weight: bold;
+      color: #c00;
+      margin-right: 5px;
+    }
+    &-origin {
+      color: #777;
+      font-size: 90%;
+    }
+  }
+  .drop-item {
+    position: relative;
+    font-size: 14px;
+    padding-right: 24px;
+    border-top: 1px solid rgba(#000, 0.1);
+    .d-grid {
+      margin-right: 16px - 24px;
+    }
+  }
+  .trash.text-danger {
+    @include absolute(0, 0, 0);
+    z-index: 111;
+    display: flex;
+    align-items: center;
+    padding: 4px;
+  }
+  .drop-item:hover .trash.text-danger {
+    background: rgba($danger, 0.05);
+    &:hover {
+      background: $danger;
+      color: #fff !important;
+    }
+  }
+}

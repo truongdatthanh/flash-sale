@@ -1,0 +1,30 @@
+<svg width="1630" height="1826" viewBox="0 0 1630 1826" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_b_268_667)">
+<ellipse cx="631.037" cy="622.18" rx="422.694" ry="471.005" transform="rotate(-52.4484 631.037 622.18)" fill="url(#paint0_radial_268_667)"/>
+</g>
+<g filter="url(#filter1_b_268_667)">
+<ellipse cx="863.129" cy="1079.44" rx="662" ry="685" transform="rotate(-97.5674 863.129 1079.44)" fill="url(#paint1_radial_268_667)" fillOpacity="0.86"/>
+</g>
+<defs>
+<filter id="filter0_b_268_667" x="173.335" y="176.914" width="915.404" height="890.531" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feGaussianBlur in="BackgroundImageFix" stdDeviation="2"/>
+<feComposite in2="SourceAlpha" operator="in" result="effect1_backgroundBlur_268_667"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_backgroundBlur_268_667" result="shape"/>
+</filter>
+<filter id="filter1_b_268_667" x="174.447" y="412.958" width="1377.37" height="1332.97" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feGaussianBlur in="BackgroundImageFix" stdDeviation="2"/>
+<feComposite in2="SourceAlpha" operator="in" result="effect1_backgroundBlur_268_667"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_backgroundBlur_268_667" result="shape"/>
+</filter>
+<radialGradient id="paint0_radial_268_667" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(631.037 622.18) rotate(90) scale(471.005 422.694)">
+<stop stop-color="#E388D3"/>
+<stop offset="1" stop-color="#E388D3" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="paint1_radial_268_667" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(863.129 1079.44) rotate(90) scale(685 662)">
+<stop offset="0.03" stop-color="#5442AC"/>
+<stop offset="1" stop-color="#5442AC" stop-opacity="0"/>
+</radialGradient>
+</defs>
+</svg>

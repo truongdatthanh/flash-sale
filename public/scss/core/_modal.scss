@@ -1,0 +1,91 @@
+.modal {
+  .modal-content > .btn-close {
+    @include absolute(0, 0);
+    z-index: 77;
+    margin: 6px;
+    border-radius: 50%;
+    width: 26px;
+    height: 26px;
+    background-color: #f3f3f3;
+  }
+}
+.modal-backdrop {
+  background-color: rgba(#000, 0.6);
+  backdrop-filter: blur(1rem);
+  &.show {
+    opacity: 1;
+  }
+}
+
+.modal-team {
+  .modal-content {
+    .modal-body {
+      padding: 40px 24px;
+    }
+    .teamInfo {
+      &__block {
+        display: block;
+        position: relative;
+        z-index: 1;
+        max-height: 100%;
+      }
+      &__thumb {
+        display: block;
+        position: relative;
+        z-index: 1;
+        padding-bottom: 125%;
+        margin-bottom: 12px;
+        border-radius: 3px;
+        img {
+          @include absolute(0, 0, 0, 0);
+          @extend %fit-cover;
+          border-radius: 3px;
+        }
+      }
+      &__content {
+        max-height: 600px;
+        overflow: auto;
+        scrollbar-width: thin;
+        padding-right: 24px;
+        .tt {
+          --tt: 1.5rem;
+          margin-bottom: 2px;
+          line-height: 1.2;
+          color: $primary;
+        }
+        .title {
+          color: $desc;
+          font-size: 0.9375rem;
+          margin-bottom: 0.75rem;
+        }
+      }
+    }
+  }
+}
+@include media-breakpoint-up(md) {
+  .modal-team {
+    .modal-dialog {
+      max-width: 720px;
+    }
+    .modal-content {
+      .modal-body {
+        padding: 48px;
+        .teamInfo {
+          &__block {
+            display: flex;
+            align-items: start;
+          }
+          &__thumb {
+            width: 35%;
+            flex: 0 0 auto;
+            padding-bottom: 55%;
+            margin-right: 1.25rem;
+          }
+          &__content {
+            max-height: 350px;
+          }
+        }
+      }
+    }
+  }
+}

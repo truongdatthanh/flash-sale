@@ -1,0 +1,1 @@
+self.__REACT_LOADABLE_MANIFEST="{\"components\\\\Hero.jsx -> wow.js\":{\"id\":\"components\\\\Hero.jsx -> wow.js\",\"files\":[\"static/chunks/_app-pages-browser_node_modules_wow_js_dist_wow_js.js\"]}}"
